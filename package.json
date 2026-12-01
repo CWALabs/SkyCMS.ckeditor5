@@ -62,7 +62,7 @@
     "eslint-plugin-ckeditor5-rules": "^16.0.0",
     "estree-walker": "^3.0.3",
     "fs-extra": "^11.0.0",
-    "glob": "^13.0.0",
+    "glob": "^14.0.6",
     "globals": "^16.1.0",
     "husky": "^9.1.7",
     "js-yaml": "^4.2.0",
